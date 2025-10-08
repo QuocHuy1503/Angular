@@ -1,0 +1,67 @@
+<div class="register-container">
+  <div class="register-card">
+    <h2>Tạo tài khoản</h2>
+
+    <form novalidate [formGroup]="registerForm" (ngSubmit)="onSumbit()">
+      <!-- Username -->
+      <div class="form-group">
+        <label for="username">Tên người dùng</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          required
+          formGroupControlName="username"
+          placeholder="Nhập tên của bạn"
+        />
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          formGroupControlName="email"
+          placeholder="Nhập email của bạn"
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="password">Mật khẩu</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          minlength="6"
+          formGroupControlName="password"
+          placeholder="Tạo mật khẩu"
+        />
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label for="confirmPassword">Xác nhận mật khẩu</label>
+        <input
+          type="password"
+          id="confirmPassword"
+          name="confirmPassword"
+          formGroupControlName="confirmPassword"
+          required
+          placeholder="Nhập lại mật khẩu"
+        />
+      </div>
+
+      <!-- <button type="submit" [disabled]="!registerForm.valid">Đăng ký</button> -->
+
+      <p class="login-link">
+        Đã có tài khoản?
+        <a routerLink="/login">Đăng nhập ngay</a>
+      </p>
+    </form>
+  </div>
+</div>
