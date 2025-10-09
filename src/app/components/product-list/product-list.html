@@ -1,0 +1,15 @@
+<div class="product-list-container">
+  <h1 class="page-title">Product List</h1>
+
+  <div class="product-grid">
+    <div class="product-card" *ngFor="let product of products">
+      <img [src]="product.image" [alt]="product.name" class="product-image" />
+      <div class="product-info">
+        <h2>{{ product.name }}</h2>
+        <p class="description">{{ product.description }}</p>
+        <p class="price">{{ product.price | currency: 'VND' }}</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>

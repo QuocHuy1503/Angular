@@ -10,24 +10,19 @@ import { Router } from '@angular/router';
   styleUrl: './register.scss'
 })
 
-function passwordMatchValidator(form: FormGroup) {
-  const password = form.get('password')?.value;
-  const confirmPassword = form.get('confirmPassword')?.value;
-  return password === confirmPassword ? null : { passwordMismatch: true };
-}
 export class Register {
-  
+
   router = inject(Router);
 
   registerForm: FormGroup;
 
   constructor(private fb: FormBuilder) {
     this.registerForm = this.fb.group({
-      username: ['', Validators.required],
-      email: ['', Validators.required, Validators.email],
-      password: ['', Validators.required, Validators.minLength(6)],
-      confirmPassword: ['', Validators.required]
-    }, { validators: });
+      username: ['', [Validators.required]],
+      email: ['', [Validators.required, Validators.email]],
+      password: ['', [Validators.required, Validators.minLength(6)]],
+      confirmPassword: ['', [Validators.required]]
+    }, { validators: passwordMatchValidator });
   } 
 
   onSumbit(){
@@ -38,4 +33,10 @@ export class Register {
       alert('Form is invalid');
     }
   }
+}
+
+function passwordMatchValidator(form: FormGroup) {
+  const password = form.get('password')?.value;
+  const confirmPassword = form.get('confirmPassword')?.value;
+  return password == confirmPassword ? null : { passwordMismatch: true };
 }

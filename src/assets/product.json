@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Whey Protein Gold Standard",
+    "price": 850000,
+    "image": "assets/images/whey.jpg",
+    "description": "High-quality protein for muscle growth and recovery."
+  },
+  {
+    "id": 2,
+    "name": "Creatine Monohydrate",
+    "price": 450000,
+    "image": "assets/images/creatine.jpg",
+    "description": "Supports strength, power, and endurance."
+  },
+  {
+    "id": 3,
+    "name": "BCAA 2:1:1",
+    "price": 350000,
+    "image": "assets/images/bcaa.jpg",
+    "description": "Enhances recovery and reduces fatigue during workouts."
+  },
+  {
+    "id": 4,
+    "name": "Pre-Workout Energy",
+    "price": 500000,
+    "image": "assets/images/preworkout.jpg",
+    "description": "Boosts focus, energy, and performance before exercise."
+  }
+]

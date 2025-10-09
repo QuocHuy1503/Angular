@@ -11,7 +11,7 @@
           id="username"
           name="username"
           required
-          formGroupControlName="username"
+          formControlName="username"
           placeholder="Nhập tên của bạn"
         />
       </div>
@@ -24,7 +24,7 @@
           id="email"
           name="email"
           required
-          formGroupControlName="email"
+          formControlName="email"
           placeholder="Nhập email của bạn"
         />
       </div>
@@ -38,7 +38,7 @@
           name="password"
           required
           minlength="6"
-          formGroupControlName="password"
+          formControlName="password"
           placeholder="Tạo mật khẩu"
         />
       </div>
@@ -50,13 +50,13 @@
           type="password"
           id="confirmPassword"
           name="confirmPassword"
-          formGroupControlName="confirmPassword"
+          formControlName="confirmPassword"
           required
           placeholder="Nhập lại mật khẩu"
         />
       </div>
 
-      <!-- <button type="submit" [disabled]="!registerForm.valid">Đăng ký</button> -->
+      <button type="submit" [disabled]="!registerForm.valid">Đăng ký</button>
 
       <p class="login-link">
         Đã có tài khoản?
